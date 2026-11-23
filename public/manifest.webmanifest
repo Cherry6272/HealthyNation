@@ -1,0 +1,24 @@
+{
+  "name": "Healthy Nation POS",
+  "short_name": "Healthy Nation",
+  "description": "Mobile-first POS, Subscription and Wallet System for Healthy Nation",
+  "start_url": "/staff",
+  "display": "standalone",
+  "background_color": "#1e332b",
+  "theme_color": "#1e332b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
